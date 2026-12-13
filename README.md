@@ -1,113 +1,321 @@
-# Hey, I'm Smruti Sanam Sahoo 👋
+ <div align="center">
 
-### 🚀 Aspiring AI Engineer | Building Intelligent Systems
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B2545,100:0891B2&height=220&section=header&text=SMRUTI%20SANAM%20SAHOO&fontSize=38&fontColor=E0F2FE&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20BUILDING%20INTELLIGENT%20SYSTEMS&descSize=13&descAlignY=58&animation=fadeIn" width="100%" />
 
-I am a developer passionate about **Artificial Intelligence, Machine Learning, Generative AI, and Software Engineering**.
+# Hey, I'm Smruti 👋
 
-I enjoy understanding how things work under the hood and transforming ideas into practical, real-world applications.
+### Aspiring AI Engineer | Generative AI | LLM Engineering | Full Stack
 
-Currently exploring the world of **LLMs, AI Agents, RAG Systems, AI Infrastructure, and Production AI Engineering.**
+*Building intelligent systems. Engineering real-world solutions.*
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-0B2545?style=for-the-badge&logo=github)](https://github.com/smrutisanamsahoo26-glitch)
+[![AI](https://img.shields.io/badge/Focus-AI%20Engineering-0891B2?style=for-the-badge&logo=openai)](https://github.com/smrutisanamsahoo26-glitch)
 
-## 🧠 About Me
-
-- 🎓 Currently pursuing my undergraduate degree.
-- 🤖 Focused on becoming an AI Engineer.
-- 🔭 Building real-world AI-powered applications.
-- 🌱 Learning LLM internals, AI system design, inference and deployment.
-- ⚙️ Interested in AI Security, LLM Evaluation and AI Governance.
-- 💡 Believe in learning by building and experimenting.
-- 🎯 Goal: Build scalable and impactful AI systems.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## `01` — ABOUT ME
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+I'm a developer passionate about building intelligent systems at the intersection of **Artificial Intelligence, Machine Learning and Software Engineering**.
 
-### AI / Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+I enjoy understanding how technologies work under the hood, exploring emerging concepts and transforming ideas into practical, real-world applications.
 
-### Generative AI
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+- 🎓 Undergraduate student pursuing a career in AI Engineering.
+- 🤖 Exploring Machine Learning, Deep Learning and Generative AI.
+- 🧠 Building with LLMs, RAG pipelines and AI Agents.
+- ⚙️ Interested in AI infrastructure, inference optimization and deployment.
+- 🔐 Exploring AI Security, LLM Guardrails, Evaluation and AI Governance.
+- 💻 Interested in full-stack development and scalable backend systems.
+- 🚀 Focused on engineering end-to-end AI applications.
 
-### Backend & Database
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### Frontend & Tools
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**My philosophy:** Don't just use AI. Understand, engineer, evaluate and optimize the systems behind it.
 
 ---
 
-## 🚀 Featured Projects
+## `02` — PROGRAMMING LANGUAGES
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css&theme=dark" />
+
+</div>
+
+| Language | Areas |
+|---|---|
+| Python | AI, ML, automation, backend development |
+| Java | Object-oriented programming, DSA |
+| JavaScript | DOM, events, frontend development |
+| HTML5 | Semantic markup and web structure |
+| CSS3 | Responsive design and styling |
+
+---
+
+## `03` — TECHNICAL ARSENAL
+
+### Artificial Intelligence & Machine Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" />
+
+</div>
+
+- Machine Learning Algorithms
+- Supervised & Unsupervised Learning
+- Feature Engineering & Data Preprocessing
+- Model Training & Evaluation
+- Deep Learning & Neural Networks
+- Computer Vision
+- OpenCV
+- PyTorch
+- Scikit-learn
+
+### Generative AI & LLM Engineering
+
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Semantic Search
+- Vector Database Concepts
+- AI Agents & Tool Calling
+- Multi-Agent Systems
+- LLM Application Development
+- Google Gemini API
+- LangChain
+
+### LLM Fine-tuning & Optimization
+
+- Supervised Fine-Tuning (SFT)
+- LoRA & QLoRA
+- PEFT
+- Hugging Face Ecosystem
+- Model Quantization
+- INT8 / INT4
+- Inference Optimization
+- KV Cache & Attention Mechanisms
+
+### AI Security & Governance
+
+- Prompt Injection & Jailbreak Risks
+- LLM Security
+- Input / Output Guardrails
+- Responsible AI
+- AI Governance
+- LLM Gateways
+- AI Observability
+- LLM Evaluation
+- RAG Evaluation
+- Agent Reliability & Tool Validation
+
+### Backend Development & APIs
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=fastapi,django&theme=dark" />
+
+</div>
+
+- FastAPI
+- Django
+- REST API Development
+- Backend Architecture
+- Authentication & Authorization
+- API Integration
+- Asynchronous Processing
+- Celery
+- Redis
+
+### Frontend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+
+</div>
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- DOM Manipulation
+- Responsive Web Design
+- Frontend–Backend Integration
+
+### Databases & Data Management
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" />
+
+</div>
+
+- PostgreSQL
+- SQL & Relational Database Concepts
+- Database Design
+- Schema Design
+- Database Relationships
+- Querying & Data Management
+- Redis
+- Vector Database Concepts
+
+### DevOps, Infrastructure & Deployment
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux&theme=dark" />
+
+</div>
+
+- Docker & Containerization
+- Docker Compose
+- Git & GitHub
+- CI/CD Concepts
+- Environment Variables & Secrets
+- Application Deployment
+- Backend Deployment
+- Database Deployment
+- Monitoring & Logging
+- Cloud Deployment Concepts
+
+### Tools & Development Environment
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=vscode,idea,windows,github&theme=dark" />
+
+</div>
+
+- VS Code
+- IntelliJ IDEA
+- Windows
+- Docker Desktop
+- GitHub
+- Antigravity
+- API Development & Testing Tools
+
+---
+
+## `04` — AI ENGINEERING & SYSTEM DESIGN
+
+Beyond writing code, I'm interested in understanding how production-grade AI systems are designed and operated.
+
+| Domain | Concepts |
+|---|---|
+| AI System Design | Architecture, scalability, reliability |
+| LLM Architecture | Tokenization, Attention, RoPE |
+| AI Inference | Latency, Throughput, KV Cache |
+| Model Optimization | Quantization, Batching, Caching |
+| RAG Architecture | Chunking, Retrieval, Reranking |
+| AI Agents | Planning, Tools, Memory, Workflows |
+| LLMOps | Evaluation, Tracing, Observability |
+| AI Security | Guardrails, Threat Modeling, Governance |
+| Backend Systems | APIs, Queues, Async Processing |
+| Infrastructure | Docker, CI/CD, Deployment |
+
+---
+
+## `05` — FEATURED PROJECTS
 
 ### 🤖 AutoLead AI
-An AI-powered automotive lead management system.
+**AI-Powered Automotive Lead Management Platform**
 
+An intelligent automotive lead management application designed around AI-powered customer conversations and lead workflows.
+
+**Technical highlights:**
 - LLM-powered conversational workflows.
-- AI agents for lead management.
 - Retrieval-Augmented Generation (RAG).
-- Backend and database integration.
+- AI Agent integration.
+- Django backend.
+- PostgreSQL database.
+- Redis and Celery for asynchronous workflows.
+- Gemini API integration.
+- Focus on security, reliability and production readiness.
 
 ### ♻️ Waste Management Marketplace
-A real-world waste exchange platform designed to connect waste generators with potential buyers.
+**AI-Powered Waste Exchange Ecosystem**
 
+A marketplace concept designed to connect waste generators with potential buyers.
+
+**Technical highlights:**
 - Image-based waste verification.
-- AI-powered classification and estimation.
-- Marketplace and admin workflows.
+- OpenCV and computer vision integration.
+- AI-assisted waste classification.
+- Estimated resale value workflows.
+- Admin dashboard and marketplace management.
+- Database-backed application architecture.
 
-### 🧠 AI & ML Experiments
-Exploring machine learning algorithms, neural networks, LLM architectures, model evaluation and AI applications.
+### 🧠 AI / ML Engineering Lab
+**Learning AI by Building and Experimenting**
 
----
+An evolving collection of practical implementations and experiments.
 
-## 📊 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
-
----
-
-## 🎯 Currently Exploring
-
-- LLM Architecture & Inference Optimization
-- RAG Pipelines & Vector Databases
-- AI Agents & Multi-Agent Systems
-- Fine-tuning LLMs (LoRA / QLoRA)
-- LLM Security & Guardrails
-- AI Evaluation & Observability
-- AI System Design & Deployment
+**Areas of exploration:**
+- Machine Learning algorithms.
+- Deep Learning architectures.
+- Neural Networks.
+- Computer Vision.
+- LLM applications.
+- AI Agents.
+- Model evaluation and optimization.
 
 ---
 
-## 🤝 Let's Connect
+## `06` — CURRENT LEARNING ROADMAP
 
-I'm always interested in connecting with developers, AI enthusiasts and people building interesting technology.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+| Area | Focus |
+|---|---|
+| LLM Engineering | Tokenization, Attention, RoPE, KV Cache |
+| RAG Systems | Embeddings, Retrieval, Reranking |
+| AI Agents | Tool Calling, Planning, Multi-Agent Systems |
+| Fine-tuning | LoRA, QLoRA, SFT, DPO |
+| AI Infrastructure | vLLM, Quantization, Batching |
+| AI Security | Prompt Injection, Guardrails, Governance |
+| LLMOps | Evaluation, Tracing, Observability |
+| System Design | Scalability, Reliability, Deployment |
 
 ---
 
-### 💭 Developer Mindset
+## `07` — GITHUB ANALYTICS
 
-> "Don't just use technology. Understand it, build with it, and make it better."
+<div align="center">
 
-⭐ Thanks for visiting my profile!
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=smrutisanamsahoo26-glitch&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smrutisanamsahoo26-glitch&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=smrutisanamsahoo26-glitch&hide_border=true&background=020617&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
+
+</div>
+
+---
+
+## `08` — CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=smrutisanamsahoo26-glitch&bg_color=020617&color=CBD5E1&line=0891B2&point=38BDF8&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## `09` — CONNECT WITH ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smrutisanamsahoo26-glitch)
+
+**Open to learning, collaborating and building meaningful technology.**
+
+</div>
+
+---
+
+<div align="center">
+
+### "The future belongs to those who understand the systems they build."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0B2545,100:020617&height=110&section=footer" width="100%" />
+
+</div>
