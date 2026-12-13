@@ -1,160 +1,113 @@
-<!--
-  ╔══════════════════════════════════════════════╗
-  ║       SMRUTI SANAM SAHOO | AI ENGINEER       ║
-  ╚══════════════════════════════════════════════╝
--->
+# Hey, I'm Smruti Sanam Sahoo 👋
 
-<div align="center">
+### 🚀 Aspiring AI Engineer | Building Intelligent Systems
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B2545,100:0891B2&height=220&section=header&text=SMRUTI%20SANAM%20SAHOO&fontSize=38&fontColor=E0F2FE&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20BUILDING%20INTELLIGENT%20SYSTEMS&descSize=13&descAlignY=58&animation=fadeIn" width="100%" />
+I am a developer passionate about **Artificial Intelligence, Machine Learning, Generative AI, and Software Engineering**.
 
-# Hey, I'm Smruti 👋
+I enjoy understanding how things work under the hood and transforming ideas into practical, real-world applications.
 
-### Aspiring AI Engineer | GenAI | LLMs | AI Agents
-
-*Engineering intelligent solutions for real-world problems.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-0B2545?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smrutisanamsahoo26-glitch)
-[![Focus](https://img.shields.io/badge/Focus-AI%20Engineering-0891B2?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/smrutisanamsahoo26-glitch)
-
-</div>
+Currently exploring the world of **LLMs, AI Agents, RAG Systems, AI Infrastructure, and Production AI Engineering.**
 
 ---
 
-## `01` — ABOUT ME
+## 🧠 About Me
 
-I'm a developer passionate about building intelligent systems at the intersection of **Artificial Intelligence and Software Engineering**.
-
-I enjoy understanding how things work under the hood, experimenting with emerging technologies, and transforming ideas into practical applications.
-
-- 🎓 Undergraduate student pursuing a career in AI Engineering.
-- 🤖 Exploring Machine Learning, Deep Learning and Generative AI.
-- 🧠 Interested in LLM architectures, RAG pipelines and AI Agents.
-- ⚙️ Learning production AI infrastructure, inference and deployment.
-- 🔐 Exploring AI Security, Guardrails, Evaluation and Governance.
-- 🚀 Focused on building real-world, end-to-end AI applications.
-
-**My philosophy:** Don't just build AI applications. Understand, engineer and optimize the systems behind them.
+- 🎓 Currently pursuing my undergraduate degree.
+- 🤖 Focused on becoming an AI Engineer.
+- 🔭 Building real-world AI-powered applications.
+- 🌱 Learning LLM internals, AI system design, inference and deployment.
+- ⚙️ Interested in AI Security, LLM Evaluation and AI Governance.
+- 💡 Believe in learning by building and experimenting.
+- 🎯 Goal: Build scalable and impactful AI systems.
 
 ---
 
-## `02` — TECHNICAL ARSENAL
+## 🛠️ Tech Stack
 
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### AI / Machine Learning
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" />
+### Generative AI
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-### Backend / Database
+### Backend & Database
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,redis&theme=dark" />
-
-### Frontend / DevOps / Tools
-
-<img src="https://skillicons.dev/icons?i=react,docker,git,github,vscode&theme=dark" />
-
-</div>
-
-**Currently exploring:** LangChain, RAG, LLM Fine-tuning, Vector Databases, PEFT, vLLM, LLM Evaluation and AI Observability.
+### Frontend & Tools
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## `03` — FEATURED PROJECTS
+## 🚀 Featured Projects
 
 ### 🤖 AutoLead AI
-**AI-powered automotive lead management system**
-
-Building an intelligent platform for automotive lead management and customer conversations.
+An AI-powered automotive lead management system.
 
 - LLM-powered conversational workflows.
+- AI agents for lead management.
 - Retrieval-Augmented Generation (RAG).
-- AI agent integration.
-- Backend APIs and PostgreSQL integration.
-- Focus on production readiness and reliable workflows.
+- Backend and database integration.
 
 ### ♻️ Waste Management Marketplace
-**Technology for a more sustainable ecosystem**
-
-A marketplace concept connecting waste generators and potential buyers.
+A real-world waste exchange platform designed to connect waste generators with potential buyers.
 
 - Image-based waste verification.
-- Computer vision integration.
-- AI-assisted waste classification and estimation.
-- Admin dashboard and marketplace workflows.
+- AI-powered classification and estimation.
+- Marketplace and admin workflows.
 
-### 🧠 AI / ML Engineering Lab
-**Learning by implementing**
-
-An evolving collection of experiments and implementations covering:
-
-- Machine Learning algorithms.
-- Deep Learning and neural networks.
-- LLM architectures and inference.
-- AI agents and automation.
-- Model evaluation and optimization.
+### 🧠 AI & ML Experiments
+Exploring machine learning algorithms, neural networks, LLM architectures, model evaluation and AI applications.
 
 ---
 
-## `04` — CURRENT LEARNING PATH
+## 📊 GitHub Analytics
 
-| Domain | Areas of Exploration |
-|:---|:---|
-| LLM Engineering | Attention, RoPE, KV Cache, Tokenization |
-| RAG Systems | Embeddings, Retrieval, Reranking |
-| AI Agents | Tool Calling, Planning, Multi-Agent Systems |
-| Fine-tuning | LoRA, QLoRA, SFT, DPO |
-| AI Infrastructure | Inference, Batching, Quantization |
-| AI Security | Prompt Injection, Guardrails, Governance |
-| LLMOps | Evaluation, Tracing, Observability |
-| System Design | Scalability, Reliability, Deployment |
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
 
 ---
 
-## `05` — GITHUB ANALYTICS
+## 🎯 Currently Exploring
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=smrutisanamsahoo26-glitch&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smrutisanamsahoo26-glitch&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=smrutisanamsahoo26-glitch&hide_border=true&background=020617&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
-
-</div>
+- LLM Architecture & Inference Optimization
+- RAG Pipelines & Vector Databases
+- AI Agents & Multi-Agent Systems
+- Fine-tuning LLMs (LoRA / QLoRA)
+- LLM Security & Guardrails
+- AI Evaluation & Observability
+- AI System Design & Deployment
 
 ---
 
-## `06` — CONTRIBUTION GRAPH
+## 🤝 Let's Connect
 
-<div align="center">
+I'm always interested in connecting with developers, AI enthusiasts and people building interesting technology.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=smrutisanamsahoo26-glitch&bg_color=020617&color=CBD5E1&line=0891B2&point=38BDF8&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## `07` — CONNECT WITH ME
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-smrutisanamsahoo26--glitch-0B2545?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smrutisanamsahoo26-glitch)
-
-**Open to learning, collaborating and building meaningful technology.**
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 ---
 
-<div align="center">
+### 💭 Developer Mindset
 
-### "The future belongs to those who understand the systems they build."
+> "Don't just use technology. Understand it, build with it, and make it better."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0B2545,100:020617&height=110&section=footer" width="100%" />
-
-</div>
+⭐ Thanks for visiting my profile!
